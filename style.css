@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+}
+.all{
+    width:336px;
+    min-height: 236px;
+    height: auto;
+    border-radius: 10px;
+    border: 1.5px solid #c4c4c4;
+}
+.yellow{
+    height: 28px;
+    background-color: #FFDC40;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+}
+p{
+    font-family: "Roboto", sans-serif;
+    font-weight: 900;
+    line-height: 13px;
+    font-size: 26px;
+    text-align: center;
+    color: #000000;
+}
+.image1{
+    display: flex;
+    justify-content: flex-end;
+}
+.image1 img{
+    width: 25px;
+    height: 15px;
+    margin-left: 281px;
+    margin-right: 30px;
+    cursor: pointer;
+}
+.inputArea{
+    position: relative;
+    display: flex;
+    justify-content: center;
+
+}
+.inputArea input{
+    width: 280px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1.5px solid #c4c4c4;
+    margin-left: 20px;
+    margin-top: 11px;
+}
+.image2{
+    position: absolute;
+    right: 50px;
+    bottom: 12px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-content: center;
+    cursor: pointer;
+
+}
+.purple{
+    margin-top: 18px;
+    margin-left: 92px;
+   
+
+}
+.purple1{
+    background-color:#9953F1;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    border: none;
+    position: absolute;
+    cursor: pointer;
+    
+    
+}
+
+.purple2{
+    width: 150px;
+    height: 42px;
+    background-color:#833AE0;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+    border: none;
+    right: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+
+}
+.task{
+    margin-top: 8px;
+    margin-left: 30px;
+    margin-right: 30px;
+    border-radius: 10px;
+    min-height: 30px;
+    border: 1.5px solid #C4C4C4;
+    display: none;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
